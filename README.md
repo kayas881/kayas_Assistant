@@ -1,5 +1,7 @@
 # Kayas AI Assistant
 
+[![CI](https://github.com/kayas881/kayas_Assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/kayas881/kayas_Assistant/actions/workflows/ci.yml)
+
 A Windows desktop agent I started in 2024 after a diploma chatbot and a long JARVIS itch. It lives on the machine: CLI, optional GUI, voice, and a set of executors that can drive native UI, a browser, or a few APIs.
 
 The 32B model does not run on the laptop. Reasoning goes to a remote **Qwen3-32B-AWQ** (usually vLLM behind an ngrok tunnel from a Kaggle GPU) or Groq, depending on what is configured. Desktop clicks stay local.

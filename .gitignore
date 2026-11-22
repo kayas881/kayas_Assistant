@@ -102,6 +102,14 @@ models/
 *.safetensors
 brain_training/final_adapter/adapter_model.safetensors
 
+# Video walkthroughs (hosted on YouTube / GitHub Assets)
+*.mp4
+demo/*.mp4
+
+# Training datasets (raw and processed)
+*.jsonl
+brain_training/training data/
+
 # HuggingFace cache
 .cache/
 
