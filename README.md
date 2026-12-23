@@ -6,7 +6,11 @@ A Windows desktop agent I started in 2024 after a diploma chatbot and a long JAR
 
 One setup I used sends reasoning to a remote **Qwen3-32B-AWQ** served by vLLM on a Kaggle GPU. The code also has Groq, Ollama, and Hugging Face backends. The configured backend determines where inference runs. Windows clicks and typing are carried out on the desktop.
 
-**Walkthrough:** [YouTube](https://youtu.be/nnDcUl4WiPE) · [video file](https://github.com/user-attachments/assets/84f3ddf8-f055-472e-9134-be1e9cbe1cfa)
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/84f3ddf8-f055-472e-9134-be1e9cbe1cfa" width="60%"> </video>
+</div>
+
+A recorded walkthrough of selected Windows tasks. Also on [YouTube](https://youtu.be/nnDcUl4WiPE).
 
 ![Kayas CLI session](docs/cli.jpg)
 
